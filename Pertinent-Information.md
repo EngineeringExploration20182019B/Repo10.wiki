@@ -121,6 +121,45 @@ Pallet is a structural foundation of a unit load which allows handling and stora
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaZekwHErX7deA8lseM10gF_qAqZFfV2BQFZapsOiVdhz5f-xF)
 
+# Uses of pick and place robot in our sourroundings
+
+## Used in Industries
+Here the pick n place robots are used to carry many heavy tools of automobiles which cannot be carried out by normal human beings. and it can do several tasks at a time and reduces time of humans which is the most precious.  
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgVmHSq0tIe9C0l4nrA9wU0Xfua4M3q3UxLzjYs882R9eUQeDr)
+
+## Used in Warehouses
+Here the pick and place robots are used to handle many heavy materials at a time which reduces human effort and time.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROnZZZL6E6C3lBSgI-43lPShOZLwHTHCA0poBHZJ16LCTVDCHP)
+
+## Used in ports
+This is the portal area which is filled with many heavy tools of ships. Many heavy and big tanks and load materials are unloaded by pick and place robots  
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqkYCR4s-Jy4Jf208qcdh-3hd5uXlNve3od4AVI3F2jVkjuHtJ)
+
+# Cost Estimation For existing solution
+Looking at the market, quality, efficiency, built quality and user friendliness of the product. People would pay about Rs 5000-6000
+
+# Reference links
+
+[1] - https://www.elprocus.com/pick-n-place-robot/
+
+[2] - https://www.granta-automation.co.uk
+
+[3] - https://www.elprocus.com/pick-n-place-robot/
+
+[4] - https://www.bastiansolutions.com/solutions/technology/conveyor-systems
+
+[5] - www.mhi.org/fundamentals/material-handling
+
+[6] - https://www.bastiansolutions.com/solutions/technology/automated-guided-vehicles
+
+[7] -  https://packagingrevolution.net/pallets-introduction-to-pallet-usage/
+
+
+
+
 
 
 
