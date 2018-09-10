@@ -16,8 +16,86 @@ C) Up and down movement of the arm [1]
 Probably the most common type of pick and place robot is the robotic arm type; which typically come as 5 axis robots for standard pick and place application in plane, or 6 axis robots for more complex application where the products need twisting from the horizontal [2]
 
 ![](https://cdn-reichelt.de/bilder/web/artikel_ws/X400/ROBOT-ARM-BIG.jpg)
+
 ## Cartesian 
 The cartesian robot is also a very common type of pick and place robot, that used to be cheaper, but it is now not so commonly installed apart from for injection moulding machines [2]
+
+![](http://ritmindustry.com/upload/items/182/182154.jpg)
+
+## Fast Pick
+Fast pick robots are also another option for pick and place robot; with cycles times as fast as 150 cycles per minute. [2]
+
+![](https://www.kaufmanengsys.com/images/Case_Packing_03.jpg)
+
+## Delta 
+Delta robots are mounted above conveyors and are typically used for high speed pick and place applications [2]
+
+![](https://i.ytimg.com/vi/GRZ6ChFIpws/maxresdefault.jpg)
+
+## Collaborative 
+In recent years a wide range of different types of collaborative robot have hit the market and these are becoming increasingly used in industrial application, but they are used in industrial applications, but they are smaller, slower robots with less of the complex functionality available. [2]
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9O220WjQ1zkhbRTqrwuwMRh-KchgAf4_r60qu4FT7K10StpY2)
+
+# DIY PROJECTS
+## Solar Car
+
+![](https://i.ytimg.com/vi/Wm7ViTyEtnY/maxresdefault.jpg)
+
+This is a prototype solar car.
+This is based on the fact that reduces pollution and it is renewable resources-based car i.e. solar energy. The car works on principle of photo voltaic effect. The car is little expensive than normal vehicle or car as it holds a solar panel which is made up of silicon and which is costly enough. 
+                 The use of this is that it can work as same as the fuel-based vehicle does but the change is one that it doesn’t use any fuel which is non-renewable resources of energy.
+Hence it is one type of eco-friendly vehicle which is need to our environment as it is getting polluted through the polluted air burnt by the vehicles.
+The solar panels consist of several solar collectors which stores solar energy and converts to mechanical energy in this case. it does not need any type of external energy until it has solar energy stored in it.
+
+# Working Principle 
+The basic function of a pick and place robot is done by its joints. Joints are analogous to human joints and are used to join the two consecutive rigid bodies in the robot. They can be rotary joint or linear joint. To add a joint to any link of a robot, we need to know about the degrees of freedom and degrees of movement for that body part. Degrees of freedom implement the linear and rotational movement of the body and Degrees of movement imply the number of axis the body can move.
+
+![](https://www.elprocus.com/wp-content/uploads/2013/09/A-Simple-Pick-and-Place-Robot.jpg)
+
+A simple pick and place robot consist of two rigid bodies on a moving base, connected together with rotary joint. A rotary joint is a one which provides rotation in 360 degrees around any one of the axes.
+
+•The bottom or the base is attached with wheels which provide linear movement.
+
+•The 1st rigid body is fixed and supports the second rigid body to which the end effector is provided.
+
+•The 2nd rigid body is provided with movement in all 3 axes and has 3 degrees of freedom. It is connected to the 1stbody with a rotational joint.
+
+•The end effector should accommodate all 6 degrees of freedom, in order to reach all sides of the component, to take up position to any height.
+
+On a whole, the basic pick and place robot works as follows:
+
+•The wheels underneath the base help to move the robot to the desired location.
+
+•The rigid body supporting the end effector bends or straightens up to reach the position where the object is placed.
+
+•The end effector picks up the object with a strong grip and places it at the desired position. [3]
+
+# Components needed for this design
+
+## Grippers
+![](https://www.robosapi.com/assets/images/workshops/robotic-gripper.jpg)
+
+## Actuators
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPtgiUy_-zj-XnHPH6uPp1GR10Zy6aBCBq3ZClnx3JUHnH8UN1qQ)
+
+## Sensors
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-bVXbyqml6ma5n3FC3dUFAKLE7J8pp5JghMmZ9y2sUpuJXk5)
+
+## Microcontroller
+![](https://www.elprocus.com/wp-content/uploads/2013/02/12.jpg)
+
+## DC Geared Motor
+![](https://images-na.ssl-images-amazon.com/images/I/419viMKXWyL._SX425_.jpg)
+
+
+
+
+
+
+
+
+
 
 
 
