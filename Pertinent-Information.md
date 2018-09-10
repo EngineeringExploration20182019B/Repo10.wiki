@@ -88,6 +88,39 @@ On a whole, the basic pick and place robot works as follows:
 ## DC Geared Motor
 ![](https://images-na.ssl-images-amazon.com/images/I/419viMKXWyL._SX425_.jpg)
 
+## DC Motor
+![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
+
+## Servo Motor
+![](https://5.imimg.com/data5/IF/GE/MY-9763727/ac-servo-motor-500x500.jpg)
+
+## DIP Switches
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn3wnUY-HBCo6i9ZNveC_N81MNJU-vPwpu2Fg69Qf_K9MdHL5c)
+
+# Direct Solution that are available for the need statement
+There is different solution for the above need statement some of them are shown below
+
+## Conveyors
+Conveyors are used when materials is to be moved frequently between specific points over a fixed path and when there is sufficient flow of volume to justify the fixed conveyor investment. Conveyor systems allow quick and efficient transportation for a wide variety of materials, which make them popular in the material handling and packing  [4]
+
+![](https://cfnewsads.thomasnet.com/images/cmsimage/image/conveyors/slat-apron-conveyor.jpg)
+
+## Material Handling
+Material Handling is the movement, protection, storage and control of materials and products throughout the manufacturing, warehousing, distribution, consumption and disposal. As a process, material handling incorporates a wide range of manual, semi-automated and automated equipment and systems that supports logistics and make the supply chain work [5]
+
+![](https://engrreview.com/wp-content/uploads/2017/12/Indian-Material-Handling-Industry-Eying-the-future.jpg)
+
+## Automated Guided Vehicle [AGV]
+An automated guided vehicle is a portable robot that follows markers or wires in the floor, or uses vision, magnets, or lasers for navigation. They are most often used in the industrial application to move materials around a manufacturing facility or warehouse [6]
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/AGVs_amarillos.jpg/220px-AGVs_amarillos.jpg)
+
+## Pallet
+A pallet is a flat transport structure, which supports goods in a stable fashion.
+Pallet is a structural foundation of a unit load which allows handling and storage efficiencies. Goods or shipping containers are often placed on a pallet secured with strapping and shipped. [7]
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaZekwHErX7deA8lseM10gF_qAqZFfV2BQFZapsOiVdhz5f-xF)
+
 
 
 
