@@ -8,3 +8,4 @@
 ## Electrical/Electronic Circuit Diagram
 ![](https://user-images.githubusercontent.com/42491798/49444675-e244ad80-f7f5-11e8-95de-c7328349551e.PNG)
 ## Flow chart
+![](https://user-images.githubusercontent.com/42970596/49449317-a06d3480-f800-11e8-8fab-c3ffa31b92b4.PNG)
