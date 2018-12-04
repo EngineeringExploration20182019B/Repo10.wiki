@@ -54,6 +54,18 @@ The Best Selected Concept is Concept  3
 
 ![2](https://user-images.githubusercontent.com/42615768/49449796-afa0b200-f801-11e8-9650-5b08d27481d4.JPG)
 
+## Component Hierarchy
+
+![3](https://user-images.githubusercontent.com/42615768/49449946-027a6980-f802-11e8-8281-caf2663a48d7.JPG)
+
+## Functional Structure
+
+![4](https://user-images.githubusercontent.com/42615768/49450043-35246200-f802-11e8-92ad-908e81528ff3.JPG)
+
+
+## Clustering of Functional Sturcture
+
+![5](https://user-images.githubusercontent.com/42615768/49450197-859bbf80-f802-11e8-8dc0-0993d1216398.JPG)
 
 
 
