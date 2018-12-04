@@ -6,7 +6,7 @@
 
 
 ## Bill of materials
-|sin no |  bill of materials  |
+|sl no |  bill of materials  |
 
 
 
