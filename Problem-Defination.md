@@ -5,7 +5,7 @@
 
 |sl.no|Question such as|Answers|Establish whether it is objectives\constrains\functions|
 |-----|----------------|-------|--------------------------------------------------------|
-|1|What are the features excepted|automatic?|Constrains|
+|1|What are the features excepted|automatic|Constrains|
 |2|Should the robot be movable or stationary?|Stationary|Constraints|
 |3|Maximum weight the robot can lift?| 200-250 grams|Objectives|
 |4|What is the source of energy?|Adapter|Objectives|
