@@ -50,6 +50,10 @@ The Best Selected Concept is Concept  3
 
 ![1](https://user-images.githubusercontent.com/42615768/49449601-415bef80-f801-11e8-9e61-4a622cf564cc.png)
 
+## Clustering of associated functions and subfunctions
+
+![2](https://user-images.githubusercontent.com/42615768/49449796-afa0b200-f801-11e8-9650-5b08d27481d4.JPG)
+
 
 
 
