@@ -46,7 +46,9 @@ The Best Selected Concept is Concept  3
 
 ### Product Architecture
 
-##Creation of functional structure
+## Creation of functional structure
+
+![](![1](https://user-images.githubusercontent.com/42615768/49448934-dd84f700-f7ff-11e8-99fc-c74d336ab092.png))
 
 
 
