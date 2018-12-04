@@ -45,6 +45,7 @@ The Best Selected Concept is Concept  3
 |4|Easy to carry|--|It can"t be carried easily|
 
 ### Product Architecture
+* 
 
 
 
