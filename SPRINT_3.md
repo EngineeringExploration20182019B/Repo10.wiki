@@ -20,5 +20,5 @@
 |TOTAL--|--------------------|--------|3750|
 ## 6.LIMITATIONS OF PRESENT WORK AND FUTURE SCOPE
 ### 1.It can sort objects of only three different dimensions. To be more specific only a cubical box.
-2.At a time only one box can be placed on conveyor belt.
-3.The
+## 2.At a time only one box can be placed on conveyor belt.
+## 3.The placing of the boxes on the conveyor belt is manual.
