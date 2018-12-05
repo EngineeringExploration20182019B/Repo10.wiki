@@ -1,5 +1,5 @@
 ##  3-D model
-https://user-images.githubusercontent.com/42491798/49494638-4fa01f00-f886-11e8-9ca1-324d5e5d9386.PNG
+![sprint 1 1](https://user-images.githubusercontent.com/42491798/49494638-4fa01f00-f886-11e8-9ca1-324d5e5d9386.PNG)
 ## Bill of materials
 |Sl.No | part name|material with which the part is made of|description about part|Quantity required|
 |------|---------------|---------------------------|-------------------|-----------|
