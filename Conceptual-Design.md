@@ -36,6 +36,24 @@ Design a pick and place robot for cargo ware house industrialists which should b
 |Object Sensing|IR SENSOR|RGB SENSOR|Sonar sensor|Ultrasonic sensor|
 |Picking and Placing|Gripper|Hook|Vaccum|End Effector|
 
+### 2.5 Draw the four conceptual models below
+
+Concept 1
+
+![3](https://user-images.githubusercontent.com/42615768/49486588-08edfd00-f865-11e8-84b9-9c9a34ff708e.jpeg)
+
+Concept 2 
+
+![1](https://user-images.githubusercontent.com/42615768/49486546-e65be400-f864-11e8-9f2a-ae2c7005e85e.jpeg)
+
+Concept 3
+
+![4](https://user-images.githubusercontent.com/42615768/49486606-202cea80-f865-11e8-974e-e2a98d9960e9.jpeg)
+
+Concept 4 
+
+![2](https://user-images.githubusercontent.com/42615768/49486625-35097e00-f865-11e8-82e5-b802ee2f545c.jpeg)
+
 
 
 
