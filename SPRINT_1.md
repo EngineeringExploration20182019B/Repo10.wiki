@@ -5,6 +5,14 @@
 |-----|---------|-------------------------------------------|----------------------|-----------------|
 |1|Conveyor Belt|Acrylic Sheet|Thickness 3mm,30cm length|2|
 |2|DC support|Acrylic Sheet|Thickness 3mm,5cm length|1|
+|3|Bolt||4*75mm |2|
+|4|Bolt||4*100mm |5|
+|5|Bolt||6*100mm |1|
+|6|Bolt||6*75mm |1|
+|7|Sleve||9.5*100mm|2|
+|8|Nut||4mm|18|
+|9|Nut||6mm|2|
+
 ## Electrical/Electronic Circuit Diagram
 ![](https://user-images.githubusercontent.com/42491798/49444675-e244ad80-f7f5-11e8-95de-c7328349551e.PNG)
 ## Flow chart
