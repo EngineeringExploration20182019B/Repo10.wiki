@@ -1,3 +1,7 @@
+## BILL OF MATERIALS
+|SL.NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|
+|-----|---------|------------------------------------|----------------------|-----------------|
+|1.|Body of robot|acrylic sheet,3mm|the body which include of the base,gripper,arm,gripper holder.|1|
 ## CIRCUIT DIAGRAM
 # ![screenshot 3](https://user-images.githubusercontent.com/42936287/49457240-54d66e80-f79f-11e8-9bdf-182c1eea0bed.png)
  ## FLOWCHART      
