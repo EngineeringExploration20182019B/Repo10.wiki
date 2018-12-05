@@ -5,3 +5,4 @@
 ## TEST PLAN 
 ### At the end of the sprint 3,we had expected our integrated conveyor belt along with the ultrasonic sensors and sorting boxes powered by servo motors to perform the desired function of sorting three cubical boxes of different dimension and place at different angles as written in the arduino code.. 
 ## FABRICATED SYSTEM
+![img_20181205_112529](https://user-images.githubusercontent.com/42936287/49493475-2002ff80-f811-11e8-9a3d-7170b386e666.jpg)
