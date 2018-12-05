@@ -20,5 +20,6 @@
 |TOTAL--|--------------------|--------|3750|
 ## 6.LIMITATIONS OF PRESENT WORK AND FUTURE SCOPE
 ### 1.It can sort objects of only three different dimensions. To be more specific only a cubical box.
-## 2.At a time only one box can be placed on conveyor belt.
-## 3.The placing of the boxes on the conveyor belt is manual.
+### 2.At a time only one box can be placed on conveyor belt.
+### 3.The placing of the boxes on the conveyor belt is manual.
+### 4.It only sorts the boxes and places at defined angles in arduino code. and designed for the same purpose. it does not indicate the task completion and the number of boxes of each category that has been sorted  
