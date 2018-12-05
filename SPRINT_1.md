@@ -9,6 +9,10 @@
 ![](https://user-images.githubusercontent.com/42491798/49444675-e244ad80-f7f5-11e8-95de-c7328349551e.PNG)
 ## Flow chart
 ![](https://user-images.githubusercontent.com/42970596/49449317-a06d3480-f800-11e8-8fab-c3ffa31b92b4.PNG)
-
-### Fabricated subsystem
+## Test Plan
+At the end of Sprint.1,we were expecting the conveyor belt to move smoothly when powered by a DC Motor and the Ultrasonic sensor to sense the distance of object from the ultrasonic sensor ,as accordingly programmed.
+So when the integration of Sprint 1 is done we were expecting the above mentioned functions to be achieved.
+## Fabricated subsystem
 ![fabricated sprint 1](https://user-images.githubusercontent.com/42615768/49487502-aac31900-f868-11e8-94bf-8839180e1728.jpeg)
+## Test Results
+During testing phase of subsystem 1,we wanted to see if the conveyor belt was working properly and the ultrasonic sensors were functioning properly as programmed.The results were as expected as the conveyor belt did function properly and the Ultrasonic sensor worked equally well.
