@@ -6,9 +6,10 @@
 
 
 ## Bill of materials
-|sl no | material name|material which made of|
-|------|---------------------|
-|1|sensors|
+|Sl.No | part name|material with which the part is made of|description about part|Quantity required|
+|------|---------------|---------------------------|-------------------|-----------|
+|1|Ultrasonic sensors|||1|
+|2||acrylic sheet|supporter|2|
 
 
 
