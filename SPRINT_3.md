@@ -15,7 +15,7 @@
 ## FABRICATED SYSTEM
 ![img_20181205_112529](https://user-images.githubusercontent.com/42936287/49493475-2002ff80-f811-11e8-9a3d-7170b386e666.jpg)
 ## TEST RESULTS
-### Here in this phase we have to build the main body and base of the bot using acrylic sheet .And assemble them and insert electronic components whereever needed.
+### Here in this phase we have to build the main body and base of the bot using acrylic sheet .And assemble them and insert electronic components wherever needed.
 ## STATEMENT OF EXPENDITURE
 |SL NO.|Item with description|Quantity|Price in Rs.|
 |------|---------------------|--------|------------|
