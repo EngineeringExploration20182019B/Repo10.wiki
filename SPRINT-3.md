@@ -11,10 +11,10 @@
 |------|---------------------|--------|------------|
 |1.|Ultrasonic sensors|2|120*2=240|
 |2.|Crepe bandage|1|180|
-|3.|Adaptor 12v,5v|500|
+|3.|Adaptor 12v,5v|1|500|
 |4.|Foam board,3mm|1|80|
 |5.|Dc motor,10rpm|1|250|
 |6.|Servo motors|3|1200|
 |7.|Arduino mega|1|950|
 |8.|Insulating tape|1|-|
-|TOTAL|3750|
+|TOTAL---------------------------------|3750|
