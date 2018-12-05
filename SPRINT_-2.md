@@ -1,10 +1,5 @@
 ##  Insert 3-D model
 
-
-
-
-
-
 ## Bill of materials
 |Sl.No | part name|material with which the part is made of|description about part|Quantity required|
 |------|---------------|---------------------------|-------------------|-----------|
