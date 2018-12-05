@@ -1,5 +1,5 @@
 ## 3-D Model
-
+![snip02](https://user-images.githubusercontent.com/42615768/49507281-2a230d80-f8a6-11e8-8c85-c2794cc75aed.JPG)
 ## BILL OF MATERIALS
 |SL.NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|
 |-----|---------|------------------------------------|----------------------|-----------------|
