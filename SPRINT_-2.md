@@ -7,6 +7,8 @@
 
 ## Bill of materials
 |sl no |  bill of materials  |
+|------|---------------------|
+|1|sensors|
 
 
 
