@@ -9,7 +9,8 @@
 |Sl.No | part name|material with which the part is made of|description about part|Quantity required|
 |------|---------------|---------------------------|-------------------|-----------|
 |1|Ultrasonic sensors|||1|
-|2||acrylic sheet|supporter|2|
+|2|conveyor support|acrylic sheet|3mm thickness,30 cm height|1|
+|3|ultrasonic support|acrylic sheet|3mm thickness,5 cm height|1|
 
 
 
