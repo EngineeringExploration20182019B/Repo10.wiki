@@ -16,6 +16,6 @@
 ## Flow Chart
 ![sinp](https://user-images.githubusercontent.com/42615768/49495684-d6a2c680-f889-11e8-91d2-191caef0326c.JPG)
 
-## Subsystem
+## Fabricated Subsystem
 
 ![whatsapp image 2018-12-05 at 12 07 25 pm](https://user-images.githubusercontent.com/42615768/49494862-174d1080-f887-11e8-96b2-5870589f727b.jpeg)
