@@ -13,3 +13,7 @@
 ## Electronic Circuit Diagram
 
 ![sprint 2](https://user-images.githubusercontent.com/42615768/49486080-389c0580-f863-11e8-8362-a0601d2476e1.JPG)
+
+## Subsystem
+
+![whatsapp image 2018-12-05 at 12 07 25 pm](https://user-images.githubusercontent.com/42615768/49494862-174d1080-f887-11e8-96b2-5870589f727b.jpeg)
