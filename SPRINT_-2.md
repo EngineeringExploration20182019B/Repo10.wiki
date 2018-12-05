@@ -6,7 +6,7 @@
 
 
 ## Bill of materials
-|sl no |  bill of materials  |
+|sl no | material name|material which made of|
 |------|---------------------|
 |1|sensors|
 
